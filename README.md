@@ -3,7 +3,7 @@
 [![PyPI](https://img.shields.io/pypi/v/AIserver.svg)](https://pypi.org/project/AIserver/)
 [![Python](https://img.shields.io/pypi/pyversions/AIserver.svg)](https://pypi.org/project/AIserver/)
 [![CI](https://github.com/NocoldBob/AIserver/actions/workflows/ci.yml/badge.svg)](https://github.com/NocoldBob/AIserver/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-MIT-2f6f50.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 
 [中文说明](docs/README.zh-CN.md)
 
@@ -224,4 +224,4 @@ python -m twine check dist/*
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
