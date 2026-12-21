@@ -1,9 +1,17 @@
 # AIserver
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-B91C1C?style=for-the-badge" alt="License MITNC-1.0" height="36"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/NO-CLAUDE-18181B?style=for-the-badge" alt="NO CLAUDE" height="36"></a>
+</p>
+
+> [!IMPORTANT]
+> **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**
+> Anthropic and other parties excluded by Section 2 receive no rights to use this work, including for model training or evaluation. Independent users may choose their own tools for purposes unrelated to Anthropic.
+
 [![PyPI](https://img.shields.io/pypi/v/AIserver.svg)](https://pypi.org/project/AIserver/)
 [![Python](https://img.shields.io/pypi/pyversions/AIserver.svg)](https://pypi.org/project/AIserver/)
 [![CI](https://github.com/NocoldBob/AIserver/actions/workflows/ci.yml/badge.svg)](https://github.com/NocoldBob/AIserver/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 
 [中文说明](docs/README.zh-CN.md)
 
